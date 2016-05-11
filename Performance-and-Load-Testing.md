@@ -12,3 +12,4 @@
 # References
 [Testing for Continuous Delivery with Visual Studio 2012 – Chapter 6: A Testing Toolbox](https://msdn.microsoft.com/es-es/library/jj159337.aspx)
 [https://github.com/chrisedebo/RabbitMQ.LoadTest](RabbitMQ Load Test)
+[Performance Testing Guidance for Web Applications](http://perftestingguide.codeplex.com/)
