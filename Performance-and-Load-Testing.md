@@ -6,9 +6,6 @@
 [Performance Test your app before Release with Load Test](https://msdn.microsoft.com/Library/vs/alm/Test/performance-testing/run-performance-tests-app-before-release)
 # Scenarios
 [Analyzing Load Test Results](https://msdn.microsoft.com/en-us/library/ee923686.aspx)
-# Debugging Scenarios
-# Performing code profile
-# Tools: Visual Studio Load and Performance Projects, VS Debugging Tools
 # References
 [Testing for Continuous Delivery with Visual Studio 2012 – Chapter 6: A Testing Toolbox](https://msdn.microsoft.com/es-es/library/jj159337.aspx)
 [https://github.com/chrisedebo/RabbitMQ.LoadTest](RabbitMQ Load Test)
